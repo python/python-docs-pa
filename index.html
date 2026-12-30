@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PythonJr - Imagine, Program, Share</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #4d97ff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .brand {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links a, .nav-right a {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background-color 0.2s;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    /* Donation Banner */
+    .banner {
+      background-color: #fff3cd;
+      border-bottom: 1px solid #ffe69c;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .banner p {
+      color: #664d03;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .banner-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    /* Buttons */
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-family: inherit;
+      transition: transform 0.1s, background-color 0.2s;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    .btn-dismiss {
+      background-color: transparent;
+      color: #664d03;
+      border: 1px solid #664d03;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+    }
+
+    .btn-dismiss:hover {
+      background-color: rgba(102, 77, 3, 0.1);
+    }
+
+    .btn-donate {
+      background-color: #ffab19;
+      color: #ffffff;
+      padding: 7px 16px;
+      font-size: 0.9rem;
+    }
+
+    .btn-donate:hover {
+      background-color: #e69500;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #4d97ff 0%, #3373cc 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+
+    .btn-start {
+      background-color: #ffab19;
+      color: #ffffff;
+      font-size: 1.2rem;
+      padding: 15px 35px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-start:hover {
+      background-color: #ff9900;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="README.md" class="brand">PythonJr</a>
+      <nav class="nav-links">
+        <a href="ideas.md">Ideas</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <a href="join.md">Join PythonJr</a>
+      <a href="#signin">Sign In</a>
+    </div>
+  </header>
+
+  <!-- Donation Banner -->
+  <section class="banner" id="donation-banner">
+    <p>Support the internet’s ad-free digital playground and help keep the nonprofit PythonJr free for every kid, everywhere.</p>
+    <div class="banner-buttons">
+      <button class="btn-dismiss" onclick="document.getElementById('donation-banner').style.display='none'">Dismiss</button>
+      <button class="btn-donate">Donate</button>
+    </div>
+  </section>
+
+  <!-- Main Hero Section -->
+  <main class="hero">
+    <h1>Create stories, games, and animations</h1>
+    <p>Share with others around the world</p>
+    <button class="btn-start">Start Creating</button>
+  </main>
+
+</body>
+</html>
