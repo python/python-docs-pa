@@ -15,7 +15,7 @@
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       color: #333;
-      background-color: #f9f9f9;
+      background-color: #f4f6f9;
       line-height: 1.6;
     }
 
@@ -131,7 +131,7 @@
       background: linear-gradient(135deg, #4d97ff 0%, #3373cc 100%);
       color: #ffffff;
       text-align: center;
-      padding: 90px 20px;
+      padding: 80px 20px;
     }
 
     .hero h1 {
@@ -156,6 +156,92 @@
 
     .btn-start:hover {
       background-color: #ff9900;
+    }
+
+    /* Featured Projects Gallery */
+    .gallery-section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .gallery-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .gallery-header h2 {
+      font-size: 1.5rem;
+      color: #2c3e50;
+    }
+
+    .gallery-header a {
+      color: #4d97ff;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .gallery-header a:hover {
+      text-decoration: underline;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .thumbnail {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      color: white;
+    }
+
+    /* Distinct colorful backgrounds for placeholder thumbnails */
+    .thumb-1 { background: linear-gradient(45deg, #ff6b6b, #ff8e53); }
+    .thumb-2 { background: linear-gradient(45deg, #1dd1a1, #10ac84); }
+    .thumb-3 { background: linear-gradient(45deg, #5f27cd, #341f97); }
+    .thumb-4 { background: linear-gradient(45deg, #ff9ff3, #f368e0); }
+
+    .project-info {
+      padding: 15px;
+    }
+
+    .project-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #4d97ff;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .project-title:hover {
+      text-decoration: underline;
+    }
+
+    .project-author {
+      font-size: 0.85rem;
+      color: #7f8c8d;
     }
 
     /* Mobile Responsiveness */
@@ -206,5 +292,52 @@
     <button class="btn-start">Start Creating</button>
   </main>
 
+  <!-- Featured Projects Gallery -->
+  <section class="gallery-section">
+    <div class="gallery-header">
+      <h2>Featured Projects</h2>
+      <a href="#explore">See more &rarr;</a>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <a href="#project1" class="thumbnail thumb-1">🚀</a>
+        <div class="project-info">
+          <a href="#project1" class="project-title">Space Maze Runner</a>
+          <p class="project-author">by AstroCoder99</p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <a href="#project2" class="thumbnail thumb-2">🐍</a>
+        <div class="project-info">
+          <a href="#project2" class="project-title">Super Python Adventure</a>
+          <p class="project-author">by PixelNinja</p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <a href="#project3" class="thumbnail thumb-3">🎹</a>
+        <div class="project-info">
+          <a href="#project3" class="project-title">Interactive Beat Maker</a>
+          <p class="project-author">by MusicWizard</p>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card">
+        <a href="#project4" class="thumbnail thumb-4">🐱</a>
+        <div class="project-info">
+          <a href="#project4" class="project-title">Virtual Pet Simulator</a>
+          <p class="project-author">by KikiCreates</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
 </body>
 </html>
+ 
